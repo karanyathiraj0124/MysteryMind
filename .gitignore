@@ -1,0 +1,5 @@
+out/
+backup/
+*.class
+.idea/
+.vscode/
